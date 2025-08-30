@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TVNORTEHD</title>
+  <script src="https://cdn.jsdelivr.net/npm/clappr@latest/dist/clappr.min.js"></script>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ff0000, #ffffff, #0000ff);
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+    h1 {
+      color: white;
+      text-shadow: 1px 1px 2px black;
+    }
+    #player {
+      width: 90%;
+      max-width: 800px;
+      height: 450px;
+      border: 4px solid white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <h1>TVNORTEHD</h1>
+  <div id="player"></div>
+  <script>
+    var player = new Clappr.Player({
+      source: "https://servilive.com:3932/live/tvnortehdlive.m3u8",
+      parentId: "#player",
+      autoPlay: true,
+      mute: false,
+      height: "100%",
+      width: "100%"
+    });
+  </script>
+</body>
+</html>
